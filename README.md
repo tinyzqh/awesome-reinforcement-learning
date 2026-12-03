@@ -65,6 +65,7 @@
 - [强化学习从入门到放弃的资料](https://github.com/wwxFromTju/awesome-reinforcement-learning-zh/blob/master/readMe.md)
 - [Reinforcement Learning Notebooks](https://github.com/Pulkit-Khandelwal/Reinforcement-Learning-Notebooks)
 - [Deep Reinforcement Learning(深度强化学习)](https://github.com/NeuronDance/DeepRL)
+- [Awesome Embodied AI（机器人学习、仿真与评测资源）](https://github.com/fendouai/awesome-embodied-ai)
 
 ## Algorithm Repos
 - [rllab](https://github.com/rll/rllab)
